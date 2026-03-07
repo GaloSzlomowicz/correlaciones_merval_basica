@@ -127,8 +127,12 @@ Se usan retornos logarítmicos en lugar de simples porque son:
 
 ---
 
-## Author
 
-**unabomber1618** · [github.com/unabomber1618](https://github.com/unabomber1618)
+## Author
+**Galo Szlomowicz** · [github.com/GaloSzlomowicz](https://github.com/GaloSzlomowicz)
+
+## License
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+> *ETL utility for Argentine market data — BYMA/ROFEX CSV exports normalized to clean Excel.*
 
 > *Historical log-return correlation matrix for Argentina's Panel Líder — full MERVAL universe, max history, daily frequency.*
